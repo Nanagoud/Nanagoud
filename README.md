@@ -1,72 +1,48 @@
-# 👋 Hi there, I'm Nanagoud
+# Nanagoud H Thabbannavar
 
-🚀 **Full-Stack Software Engineer | Node.js Specialist | Flutter | React.js/Next.js Enthusiast**
+Backend engineer in Bengaluru, India. I have 4 years of experience building and running multi-tenant B2B SaaS platforms with Node.js, TypeScript, GraphQL, MongoDB, PostgreSQL and Redis.
 
-I'm a passionate and performance-driven developer with 3 years of experience building scalable, high-quality applications across web and mobile platforms. I specialize in **Node.js**, **Flutter**, **MongoDB**, **PostgreSQL**, **React.js/Next.js**,and cloud storage solutions, and have contributed to large-scale SaaS, Fintech, and IoT platforms.
+I work mostly on performance, data integrity and authorization, from diagnosing a problem in production through to the fix and the backfill.
 
----
+## Experience
 
-## 🛠️ Tech Stack
+**Backend Engineer, Delightree** (March 2026 – Present)
+Multi-tenant franchise-management SaaS on Node.js, Apollo GraphQL, MongoDB and Redis/Bull.
 
-**Languages & Frameworks:**
-- JavaScript (Node.js), Dart (Flutter), SQL
-- Express.js, Redis, BullMQ, Chai-Mocha
-- React.js, Next.js
+- Cut a 20s GraphQL query to ~4s
+- Design and maintain the RBAC permission catalog
+- Wrote 40+ idempotent, dry-run-gated data migration scripts
 
-**Databases & Storage:**
-- MongoDB, PostgreSQL, SQLite, TimescaleDB
-- AWS S3, Azure File Storage, GCP Buckets
+**Software Engineer, Numocity Technologies** (August 2022 – February 2026)
+Energy and mobility SaaS on Node.js, TypeScript and Express microservices.
 
-**Tools & Platforms:**
-- Docker, Firebase, CRON, Git, Jira
-- Azure Functions, Microservices Architecture
+- Architected IoT uptime analytics on TimescaleDB, processing 1M+ events/day with sub-second queries
+- Engineered a multi-tenant service layer with tenant isolation across MongoDB, PostgreSQL and SQL Server
+- Integrated Razorpay and Stripe payments with idempotency keys, retries and circuit breakers
+- Developed a TypeScript storage SDK for AWS S3, Azure Blob and GCP, used to remove duplicated code across 8+ microservices
 
----
+This work is in private company repositories, so the code is not here.
 
-## 🌟 Highlights
+## Stack
 
-- 🧠 **Multi-Tenancy Services Platform**: Designed a microservice to fetch and route tenant-specific data across multiple databases using BullMQ and Node.js.
-- 💸 **Payment Gateway Integrations**: Built seamless top-up and payment workflows using REST APIs, Redis caching, and Flutter frontends.
-- 📊 **Business Metrics Dashboard**: Developed analytics APIs and Flutter dashboards with auto-refresh via CRON jobs.
-- 🌍 **Cross-Cloud File Storage SDK**: Developed a centralized Node.js package to handle file operations across AWS, Azure, and GCP.
-- 🔔 **Multi-Language Notification System**: Created a pluggable notification service supporting multilingual content across microservices.
-- ⚡ **Real-Time IoT Uptime Platform**: Used TimescaleDB to manage charge point uptime logs and materialized views for real-time analytics.
+- **Languages:** TypeScript, JavaScript (Node.js), SQL, Dart
+- **APIs:** Express.js, Apollo GraphQL, REST, OAuth2, JWT, webhooks
+- **Data:** MongoDB, PostgreSQL, TimescaleDB, Redis, SQL Server, SQLite
+- **Queues and messaging:** Bull/BullMQ, Kafka, Redis Pub/Sub
+- **Cloud and delivery:** AWS S3, Azure Blob/Functions, GCP Storage, Docker, GitHub Actions
+- **Testing and observability:** Jest, Mocha, Chai, Apollo Studio, Axiom
 
----
+## Public projects
 
-## 🏆 Awards
+- [Notion clone](https://github.com/Nanagoud/nana-s-clone-youtube): a document editor with real-time collaboration, sign-in, and AI summaries and translation. Built with Next.js, TypeScript, Firestore, Liveblocks, Clerk and Cloudflare Workers.
+- [Tenzies](https://github.com/Nanagoud/Tenzies): a small dice game in React and Vite.
+- [NeetCode submissions](https://github.com/Nanagoud/neetcode-submissions): my algorithm practice, synced from NeetCode.
 
-- ⭐ *Rising Star Award* – Numocity Technologies (2023)  
-- ⚡ *Electric Performer Award* – Numocity Technologies (2024)
+## Education and awards
 
----
+- B.E. in Computer Science and Engineering, B.N.M. Institute of Technology (2018 – 2022), CGPA 8.5/10
+- Electric Performer Award (2024) and Rising Star Award (2023), Numocity Technologies
 
-## 📫 Let's Connect
+## Contact
 
-- 📧 Email: [nanagoud007@gmail.com](mailto:nanagoud007@gmail.com)  
-- 💼 LinkedIn: [nanagoud-thabbannavar](https://www.linkedin.com/in/nanagoud-thabbannavar-aaa265194)  
-- 🌍 Portfolio: [Nanagoud's Porfolio](https://nanagoud.github.io/Portfolio-website/)
-
----
-
-## 📘 Education
-
-**Bachelor of Engineering – Computer Science**  
-B.N.M. Institute of Technology, Bengaluru  
-🎓 CGPA: 8.5
-
----
-
-## 📂 Featured GitHub Repositories
-
-| Project | Description | Tech Stack |
-|--------|-------------|------------|
-| 🚀 `multi-tenant-platform` | SaaS backend with tenant routing and BullMQ processing | Node.js, MongoDB, PostgreSQL |
-| 💳 `flutter-payment-integration` | Payment APIs and mobile integration | Flutter, Node.js, Redis |
-| 🌐 `cloud-storage-sdk` | File operations across AWS, Azure & GCP | Node.js, AWS S3, Azure Storage |
-| 📈 `business-dashboard-cms` | Admin CMS with real-time metrics and CRON jobs | Node.js, SQL, Flutter |
-
-> ⭐ Feel free to explore my repositories and contributions below. Let's build something amazing together!
-
----
-
+[nanagoud007@gmail.com](mailto:nanagoud007@gmail.com) | [LinkedIn](https://linkedin.com/in/nanagoud-thabbannavar)
