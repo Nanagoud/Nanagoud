@@ -3,7 +3,7 @@
 I'm a backend engineer with 4 years of experience on multi-tenant B2B SaaS. Most of my work is performance, data integrity and permissions: finding the cause in production, fixing it, then repairing the data it touched. I'm currently at **Delightree**, and was previously at **Numocity Technologies**.
 
 <a href="mailto:nanagoud007@gmail.com"><img src="email.svg" height="38" alt="Email me"></a>&nbsp;
-<a href="https://linkedin.com/in/nanagoud-thabbannavar"><img src="linkedin.svg" height="38" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/nanagoud-thabbannavar-aaa265194"><img src="linkedin.svg" height="38" alt="LinkedIn"></a>
 
 ## What I build
 
