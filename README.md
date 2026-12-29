@@ -1,6 +1,6 @@
 <p><img src="header.svg" width="100%" alt="Nanagoud H Thabbannavar, backend engineer in Bengaluru. One production GraphQL query went from 20 seconds to about 4."></p>
 
-I'm a backend engineer with 4 years of experience on multi-tenant B2B SaaS. Most of my work is performance, data integrity and permissions: finding the cause in production, fixing it, then repairing the data it touched. I'm currently at **Delightree**, and was previously at **Numocity Technologies**.
+I'm a backend engineer with 4 years of experience designing and building multi-tenant B2B SaaS: APIs, payment systems, event pipelines, and a reporting platform I built end to end. I'm currently at **Delightree**, and was previously at **Numocity Technologies**.
 
 <a href="mailto:nanagoud007@gmail.com"><img src="email.svg" height="38" alt="Email me"></a>&nbsp;
 <a href="https://www.linkedin.com/in/nanagoud-thabbannavar-aaa265194"><img src="linkedin.svg" height="38" alt="LinkedIn"></a>
